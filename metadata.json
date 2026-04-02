@@ -1,0 +1,5 @@
+{
+  "name": "Fall-Watch",
+  "description": "AI-powered accidental fall detection from video using Google Gemini.",
+  "requestFramePermissions": []
+}
